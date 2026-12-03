@@ -11,7 +11,8 @@ import java.security.KeyPair;
 import java.util.Base64;
 import java.util.Scanner;
 
-public class VaultClientApp {
+public class
+VaultClientApp {
 
     public static void main(String[] args) {
         CryptoService crypto = new CryptoService();
